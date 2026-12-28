@@ -15,7 +15,7 @@ dependencies:
     sdk: flutter
   path_provider: ^2.1.5
 
-  material_ui: any
+  material_ui: ^1.14.0
 dev_dependencies:
   # Integration tests for audioplayers_platform_interface are handled
   # in this package to avoid maintaining multiple example apps:

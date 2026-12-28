@@ -1,5 +1,5 @@
 import 'package:audioplayers/audioplayers.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/foundation.dart';
 
 class AudioLogger {
   static AudioLogLevel logLevel = AudioLogLevel.error;

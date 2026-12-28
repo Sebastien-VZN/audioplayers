@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/foundation.dart';
 
 extension UriCoder on Uri {
   static String encodeOnce(String uri) {
