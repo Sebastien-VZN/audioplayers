@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Cbx extends StatelessWidget {
   const Cbx(this.label, this.update, {required this.value, super.key});

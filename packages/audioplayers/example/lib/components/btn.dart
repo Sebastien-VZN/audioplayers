@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Btn extends StatelessWidget {
   const Btn({required this.txt, required this.onPressed, super.key});

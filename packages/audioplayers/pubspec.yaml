@@ -45,6 +45,7 @@ dependencies:
   synchronized: ^3.0.0
   uuid: '>=3.0.7 <5.0.0'
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter

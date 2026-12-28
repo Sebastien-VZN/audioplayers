@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TabContent extends StatelessWidget {
   const TabContent({required this.children, super.key});
