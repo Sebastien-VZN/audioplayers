@@ -35,7 +35,7 @@ The original repository suffered from excessive fragmentation and accumulated te
 ### 3. Professional Testing Strategy (Mocktail)
 - **Functional Mocks:** Systematic use of `mocktail` to isolate Dart logic from native dependencies.
 - **Full Coverage:** Core commands (`play`, `pause`, `stop`, `seek`, `dispose`) and all sources (`Url`, `Asset`, `Bytes`) are unit-tested.
-- **Bulletproof CI:** GitHub Actions validates static analysis, formatting, unit tests, and **actual compilation** for all platforms.
+- **Bulletproof CI:** GitHub Actions validates static analysis, formatting, unit tests, and **actual compilation** for Android, Linux, Windows and Web. macOS and iOS are no longer built or tested.
 
 ### 4. Code Health & Optimization
 - **Standard & Strict Linting:** Full migration from `flame_lint` to official **`flutter_lints` and `very_good_analysis`**. This ensures the codebase follows industrial Flutter best practices without superfluous custom dependencies.
